@@ -6,8 +6,8 @@ sanghyuk`s Calendar
 
 # 개발 범위
 기본적인 캘린더의 소스를 수정하고, 약간의 UI를 바꾸었습니다.
-데이터베이스와 연동하여 날짜에 해당하는 간단한 메모를 추가할 수 있도록 편집하였습니다.
-
+데이터베이스와 연동하여 날짜에 해당하는 간단한 메모를 추가할 수 있도록 편집하였습니다.![](https://blogfiles.pstatic.net/MjAxOTEwMTBfNyAg/MDAxNTcwNjcyMzgwODgx.zwzDRM88JgnHs5R4zWysjNpfLQhzPUAzpGcWkb6KNbog.SkCaUArgUiApAkq_wcHU90ryaSHiE3l3qr7ft8gbgYEg.PNG.tkdgur12347/1.png?type=w2)
+![](https://blogfiles.pstatic.net/MjAxOTEwMTBfMTE0/MDAxNTcwNjcyMzgxMTgx.m_TRCfvAnK6ASbhCGOmOYbaykAfNmbGSAdllKN4hZUYg.fdqPptp-0AUcU1uMXofgeEnvv_KXs4kMFYjo9yF4j6Ig.PNG.tkdgur12347/2.png?type=w2)
 # 개발 내용
 
 ## 이용 언어

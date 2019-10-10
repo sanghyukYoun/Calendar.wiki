@@ -28,3 +28,6 @@ MYSQL, JAVA, JSP
 
 * 10/9 메모 추가시 발생하는 버그 수정
 
+# AAR
+
+![](https://blogfiles.pstatic.net/MjAxOTEwMTBfOCAg/MDAxNTcwNjc0MzU4MDM0.4rOfY4tTX_sBtqEp3XYWztIWNO-exOZv1GdY82lMg6cg.PKjej9o687iDRA4bGOR8TIJomgCIFZtw-dcC9tawDNAg.JPEG.tkdgur12347/20191010_112410_496.jpg?type=w2)
